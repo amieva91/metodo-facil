@@ -1,0 +1,3 @@
+# metodo-facil
+
+Proyecto independiente.
